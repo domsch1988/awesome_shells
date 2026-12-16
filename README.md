@@ -197,7 +197,7 @@ This repository compiles projects that provide cohesive user-interface: panels, 
     <td><a href="https://quickshell.org">Quickshell</a></td>
     <td><a href="https://github.com/adilsongrima1-beep/minecraft-native-shell">Link</a></td>
     <td rowspan="2">
-      <a href="https://raw.githubusercontent.com/adilsongrima1-beep/minecraft-native-shell/a5733e8207df51f9eec7ee50605f86f4ec541303/screenshots/desktop.png"><img src="https://raw.githubusercontent.com/adilsongrima1-beep/minecraft-native-shell/a5733e8207df51f9eec7ee50605f86f4ec541303/screenshots/desktop.png" width="300"></a>
+      <a href="https://raw.githubusercontent.com/adilsongrima1-beep/minecraft-native-shell/e7d39a8f0c5fc26a12a12ecf887bda737588f441/screenshots/desktop.png"><img src="https://raw.githubusercontent.com/adilsongrima1-beep/minecraft-native-shell/e7d39a8f0c5fc26a12a12ecf887bda737588f441/screenshots/desktop.png" width="300"></a>
     </td>
   </tr>
   <tr>
