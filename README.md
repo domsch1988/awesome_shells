@@ -185,6 +185,24 @@ This repository compiles projects that provide cohesive user-interface: panels, 
   <tr>
     <td colspan="9">Notes: </td>
   </tr>
+  <tr>
+    <td rowspan="2"><strong>Minecraft Native Shell</strong></td>
+    <td>✅</td>
+    <td>❓</td>
+    <td>❓</td>
+    <td>❓</td>
+    <td>❓</td>
+    <td>❓</td>
+    <td>❓</td>
+    <td><a href="https://quickshell.org">Quickshell</a></td>
+    <td><a href="https://github.com/adilsongrima1-beep/minecraft-native-shell">Link</a></td>
+    <td rowspan="2">
+      <a href="https://raw.githubusercontent.com/adilsongrima1-beep/minecraft-native-shell/e7d39a8f0c5fc26a12a12ecf887bda737588f441/screenshots/desktop.png"><img src="https://raw.githubusercontent.com/adilsongrima1-beep/minecraft-native-shell/e7d39a8f0c5fc26a12a12ecf887bda737588f441/screenshots/desktop.png" width="300"></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="9">Notes: Minecraft-inspired HUD, hotbar and launcher. Tested on CachyOS with Hyprland; other compositors are unsupported and untested.</td>
+  </tr>
 </table>
 
 ---
